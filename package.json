@@ -11,5 +11,6 @@
     "build": "wrangler build",
     "publish": "wrangler publish",
     "deploy": "wrangler publish && wrangler secret put AUTH_VALUE"
-  }
+  },
+  "packageManager": "yarn@4.9.1"
 }
